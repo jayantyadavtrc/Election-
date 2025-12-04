@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Election - Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container" id="adminLogin">
+    <h2>Admin Login</h2>
+    <input id="adminPass" type="password" placeholder="Enter Admin Password" />
+    <button id="loginBtn">Login</button>
+    <p id="loginStatus" style="color:red;"></p>
+  </div>
+
+  <div class="container" id="adminView" style="display:none;">
+    <h2>Admin Panel – Election Summary</h2>
+    <div class="admin-box">
+      <p>Total Votes: <span id="totalVotes">0</span></p>
+      <button id="exportCSV">Download CSV</button>
+      <button id="exportTXT">Download TXT</button>
+      <button id="generateLinks">Generate 20 Voting Links</button>
+      <table>
+        <thead><tr><th>Candidate</th><th>Votes</th></tr></thead>
+        <tbody id="resultsTable"></tbody>
+      </table>
+      <canvas id="chart"></canvas>
+    </div>
+  </div>
+
+  <script src="tokens.js"></script>
+  <script src="admin.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
